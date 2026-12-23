@@ -1,5 +1,5 @@
 def add_dish(menu, name, ingredients, price, category):
-    menu.append({"name": name, "ingredients": ingredients, "price": price, "category": category})
+    menu.append({"name": name, "ingredients": ingredients, "price": price, "category": category.lower()})
 
 
 MENU = []
