@@ -1,4 +1,6 @@
 def add_dish(menu, name, ingredients, price, category):
+    if price < 0:
+        raise ValueError("Price cannot be negative")
     menu.append({"name": name, "ingredients": ingredients, "price": price, "category": category.lower()})
 
 
