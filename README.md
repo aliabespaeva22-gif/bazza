@@ -8,4 +8,4 @@ Git merge үйрену
 Топ: П-24-64гб
 
 ## Орнату
-Git 2.x орнатыңыз
+Git 2.x орнатыңызFast-forward test
