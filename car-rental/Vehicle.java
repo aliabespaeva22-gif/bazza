@@ -23,6 +23,6 @@ public class Vehicle {
     }
 
     public boolean isRentable() {
-        return available && inspectionPassed;
+        return available && inspectionPassed && insured;
     }
 }
