@@ -9,6 +9,9 @@ public class Vehicle {
         this.mileage = mileage;
 
         // validation
+        if (mileage <= 0) {
+            throw new IllegalArgumentException("mileage must be positive");
+        }
     }
 
     public long getMileage() {
